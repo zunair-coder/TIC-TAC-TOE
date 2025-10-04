@@ -1,0 +1,41 @@
+.cell{
+    width: 75px;
+    height: 75px;
+    border: 2px solid;
+    box-shadow: 0 0 0 2px;
+    line-height: 75px;
+    font-size: 50px;
+    cursor: pointer;
+
+}
+#gameContainer{
+    font-family: "permanent marker", cursive;
+    text-align: center;
+    color: white;
+}
+
+
+
+#cellContainer{
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    width: 225px;
+    margin: auto;
+    color: white;
+    
+}
+
+#gameContainer{
+    background-color: darkblue;     
+}
+
+#restartBtn{
+    background-color: #ff4d4d; /* Red background */
+  color: white; /* White text */
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
